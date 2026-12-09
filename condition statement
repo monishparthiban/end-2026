@@ -1,5 +1,7 @@
 confidence =int(input("Enter AI confidence score (0-100):"))
 if confidence >= 80:
    print("AI is very sure!")
+elif confidence <= 50:
+   print("Ai is medium confident!")
 else:
   print("AI is not sure, human check needed.")
